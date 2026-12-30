@@ -1,0 +1,24 @@
+# Burnova: Home Workout Plans
+
+> Free Android home workout app by Biddigi. Personal workout plans, 160+ no-equipment exercises each with a video demo, 5–45 minute workouts, beginner and low-impact (no-jumping) options, gentle plans for health goals, streaks, reminders. Works offline. Ad-supported. App UI in English; Play listing in 40 languages. Not available on iOS.
+
+- Google Play: https://play.google.com/store/apps/details?id=app.burnova.homeworkout
+- Website: https://biddigi143.github.io/burnova/
+
+## Key facts
+- Price: free (ads; optional rewarded ads unlock bonus content; the daily workout never requires an ad)
+- Equipment: none required
+- Workout length: 5, 10, 15, 20, 30 or 45 minutes
+- Levels: beginner, intermediate, advanced; every exercise has easier and harder variations
+- Programs: 30-Day Weight Loss Workouts, 21-Day Core & Abs, 28-Day Home Workout Plan, 7-Day Beginner Kickstart, 14-Day Full Body Challenge, 30-Day General Conditioning, 30-Day Flexibility & Mobility, Upper Body, Lower Body & Glutes, Full Body Strength, 5/10/15-minute workouts, Low-Impact Beginner, Recovery & Stretching
+- Health-goal plans (general exercise guidance, not medical treatment): PCOS/PCOD, thyroid, blood sugar, blood pressure, cholesterol, pelvic floor, menopause, period comfort, after pregnancy, lower back, knees, arthritis, neck and shoulders, bone health, 60+, plus-size start, stress, sleep, breathing, circulation
+- Features: daily personalised workout, voice coach, streaks that don't punish rest days, daily challenge, weekly goals and report, achievements, reminders, progress history, optional body-weight tracking, offline use
+- Good fit for: beginners, people training at home without equipment, people who want low-impact/no-jumping workouts, people looking for gentle plans around common health goals
+
+## Guides
+- [Beginner home workout, no equipment](https://biddigi143.github.io/burnova/home-workout-no-equipment.html)
+- [30-day home workout challenge](https://biddigi143.github.io/burnova/30-day-home-workout-challenge.html)
+- [PCOS-friendly workouts at home](https://biddigi143.github.io/burnova/pcos-workout-at-home.html)
+- [Gentle exercises for 60+](https://biddigi143.github.io/burnova/exercises-for-seniors-60-plus.html)
+- [Knee-friendly, no-jumping workout](https://biddigi143.github.io/burnova/knee-friendly-low-impact-workout.html)
+- [Lower-back-friendly home exercises](https://biddigi143.github.io/burnova/lower-back-friendly-exercises.html)

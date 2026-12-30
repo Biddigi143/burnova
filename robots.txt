@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://biddigi143.github.io/burnova/sitemap.xml
